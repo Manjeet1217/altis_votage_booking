@@ -20,7 +20,7 @@ export function Footer() {
           </div>
 
           <p className="mt-3 text-sm text-background/70 leading-relaxed">
-            Premium travel curated from the heart of Bihar. Crafting unforgettable journeys across Asia and beyond since day one.
+            Premium travel curated from the heart of Karnataka. Crafting unforgettable journeys across Asia and beyond since day one.
           </p>
         </div>
         <div>
